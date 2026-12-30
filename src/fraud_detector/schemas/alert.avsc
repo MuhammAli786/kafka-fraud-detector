@@ -1,0 +1,13 @@
+{
+  "type": "record", "name": "Alert", "namespace": "fraud",
+  "fields": [
+    {"name": "alert_id", "type": "string"},
+    {"name": "rule", "type": "string"},
+    {"name": "account_id", "type": "string"},
+    {"name": "triggered_by", "type": "string"},
+    {"name": "event_time_ms", "type": "long"},
+    {"name": "transaction_count", "type": "int"},
+    {"name": "total_amount", "type": {"type": "bytes", "logicalType": "decimal", "precision": 14, "scale": 2}},
+    {"name": "transaction_ids", "type": {"type": "array", "items": "string"}}
+  ]
+}

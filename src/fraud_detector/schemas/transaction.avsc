@@ -1,0 +1,11 @@
+{
+  "type": "record", "name": "Transaction", "namespace": "fraud",
+  "fields": [
+    {"name": "transaction_id", "type": "string"},
+    {"name": "account_id", "type": "string"},
+    {"name": "type", "type": {"type": "enum", "name": "TransactionType", "symbols": ["PURCHASE", "CASH_DEPOSIT"]}},
+    {"name": "amount", "type": {"type": "bytes", "logicalType": "decimal", "precision": 12, "scale": 2}},
+    {"name": "currency", "type": "string", "default": "CAD"},
+    {"name": "event_time_ms", "type": "long"}
+  ]
+}
